@@ -1,0 +1,4 @@
+/systemshow
+*.exe
+*.test
+/vendor/
